@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Conversation cleanup",
+    "description": "Delete idle conversations together with their stored logs, gated by a 3–7 day inactivity setting and a batch cleanup page.",
+    "detail": "docs/DETAIL.md"
+  }
+}

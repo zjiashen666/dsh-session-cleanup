@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "会话清理",
+    "description": "删除闲置对话并清理其磁盘日志；可设置 3–7 天未更新门槛，并提供批量清理页面。",
+    "detail": "docs/DETAIL.md"
+  }
+}
